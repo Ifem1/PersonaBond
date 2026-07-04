@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #080a0f;
+  --color-ink: #10131c;
+  --color-graphite: #171b26;
+  --color-violet: #7c5cff;
+  --color-cyan: #38d5ff;
+  --color-gold: #d9a441;
+  --color-breach: #e05263;
+  --color-exception: #42c77b;
+  --color-slate: #8d93a6;
+  --color-soft: #f4f6fb;
+  --color-smoke: #2a3040;
+
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+}
+
+body {
+  background-color: var(--color-obsidian);
+  color: var(--color-soft);
+  font-family: var(--font-body);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(124, 92, 255, 0.12), transparent),
+    radial-gradient(ellipse 60% 40% at 90% 10%, rgba(56, 213, 255, 0.05), transparent);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+}
+
+.panel {
+  background: linear-gradient(160deg, rgba(23, 27, 38, 0.85), rgba(16, 19, 28, 0.9));
+  border: 1px solid var(--color-smoke);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+}
+
+.panel-glow {
+  box-shadow: 0 0 40px rgba(124, 92, 255, 0.08);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+input, textarea, select {
+  color-scheme: dark;
+}
+
+::selection {
+  background: rgba(124, 92, 255, 0.4);
+}
